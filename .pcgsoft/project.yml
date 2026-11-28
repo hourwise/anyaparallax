@@ -8,7 +8,7 @@ project:
   category: web-client
   status: live
   statusLabel: Live
-  summary: Anyaparallax is a live photography portfolio for live music, automotive, travel, nature, portrait and event photography, with a dark monochrome presentation and privately controlled administration.
+  summary: "A photography portfolio for a photographer who shoots live music, cars, travel, nature, portraits and events: galleries, image display and print enquiries, with administration kept private. The site is live at anyaparallax.co.uk."
   lastReviewed: 2026-10-18
 repository:
   role: primary
